@@ -5,9 +5,15 @@
       "maxDuration": 10
     }
   },
-  "redirects": [
+  "rewrites": [
     {
       "source": "/",
+      "destination": "/api/home"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/github",
       "destination": "https://github.com/anuraghazra/github-readme-stats"
     }
   ]
