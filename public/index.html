@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Readme Stats</title>
+    <meta
+      name="description"
+      content="Dynamically generate stats for your GitHub readme"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+          Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .container {
+        background: white;
+        border-radius: 15px;
+        padding: 40px;
+        max-width: 800px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+      h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        color: #667eea;
+        text-align: center;
+      }
+      .subtitle {
+        text-align: center;
+        font-size: 1.2em;
+        color: #666;
+        margin-bottom: 30px;
+      }
+      .demo-section {
+        margin: 30px 0;
+        text-align: center;
+      }
+      .demo-section h2 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+        color: #333;
+      }
+      .demo-section img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      .buttons {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .button {
+        display: inline-block;
+        padding: 12px 30px;
+        background: #667eea;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+      .button:hover {
+        background: #764ba2;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      }
+      .button.secondary {
+        background: #48bb78;
+      }
+      .button.secondary:hover {
+        background: #38a169;
+      }
+      .features {
+        margin: 30px 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
+      .feature {
+        padding: 20px;
+        background: #f7fafc;
+        border-radius: 8px;
+        text-align: center;
+      }
+      .feature h3 {
+        color: #667eea;
+        margin-bottom: 10px;
+      }
+      footer {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #e2e8f0;
+        color: #718096;
+      }
+      .powered-by {
+        margin-top: 20px;
+        text-align: center;
+      }
+      .powered-by img {
+        height: 30px;
+      }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>📊 GitHub Readme Stats</h1>
+      <p class="subtitle">
+        Get dynamically generated GitHub stats on your READMEs!
+      </p>
+
+      <div class="demo-section">
+        <h2>See it in action</h2>
+        <img
+          src="/api?username=anuraghazra&show_icons=true&theme=radical"
+          alt="GitHub Stats Demo"
+        />
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <h3>📈 Stats Cards</h3>
+          <p>Display your GitHub statistics with beautiful cards</p>
+        </div>
+        <div class="feature">
+          <h3>🎨 Themes</h3>
+          <p>Choose from many pre-built themes or create your own</p>
+        </div>
+        <div class="feature">
+          <h3>🌍 Multilingual</h3>
+          <p>Support for multiple languages</p>
+        </div>
+        <div class="feature">
+          <h3>⚡ Fast</h3>
+          <p>Powered by Vercel's edge network</p>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <a
+          href="https://github.com/anuraghazra/github-readme-stats"
+          class="button"
+          target="_blank"
+          rel="noopener"
+        >
+          View on GitHub
+        </a>
+        <a
+          href="https://github.com/anuraghazra/github-readme-stats#readme"
+          class="button secondary"
+          target="_blank"
+          rel="noopener"
+        >
+          Documentation
+        </a>
+      </div>
+
+      <footer>
+        <p>
+          Made with ❤️ by
+          <a
+            href="https://github.com/anuraghazra"
+            target="_blank"
+            rel="noopener"
+            style="color: #667eea; text-decoration: none"
+            >Anurag Hazra</a
+          >
+        </p>
+        <div class="powered-by">
+          <a
+            href="https://vercel.com?utm_source=github_readme_stats_team&utm_campaign=oss"
+            target="_blank"
+            rel="noopener"
+          >
+            <img src="/powered-by-vercel.svg" alt="Powered by Vercel" />
+          </a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
